@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Innovation Leadership · Kuching 2027</title>
+  <meta name="description" content="Cohort site for the Innovation Leadership programme, Kuching, 21–26 March 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="brand">Innovation Leadership <span>· Kuching 2027</span></a>
+      <nav class="nav" id="nav">
+        <a href="#programme">Programme</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#venue">Venue</a>
+        <a href="#resources">Resources</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow" id="sponsor"></p>
+        <h1 id="title"></h1>
+        <p class="sub" id="subtitle"></p>
+        <div class="facts">
+          <div><span>Dates</span><strong id="dates"></strong></div>
+          <div><span>Location</span><strong id="location"></strong></div>
+          <div><span>Starts in</span><strong id="countdown">—</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="news">
+      <h2>Announcements</h2>
+      <ul class="news" id="announcements"></ul>
+    </section>
+
+    <section class="wrap section" id="about">
+      <h2>About the programme</h2>
+      <p class="lead" id="overview"></p>
+      <h3>You will</h3>
+      <ul class="ticks" id="outcomes"></ul>
+    </section>
+
+    <section class="section tint" id="programme">
+      <div class="wrap">
+        <h2>Programme at a glance</h2>
+        <p class="muted">Times are indicative and may change. Check Announcements for updates.</p>
+        <div class="days" id="days"></div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faculty">
+      <h2>Faculty</h2>
+      <div class="cards" id="facultyList"></div>
+    </section>
+
+    <section class="section tint" id="venue">
+      <div class="wrap two">
+        <div>
+          <h2>Venue and logistics</h2>
+          <p class="venue-name" id="venueName"></p>
+          <p class="muted" id="venueAddress"></p>
+          <a class="btn" id="mapLink" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <ul class="ticks" id="venueNotes"></ul>
+      </div>
+    </section>
+
+    <section class="wrap section" id="resources">
+      <h2>Resources</h2>
+      <div class="list" id="resourceList"></div>
+    </section>
+
+    <section class="section tint" id="faq">
+      <div class="wrap">
+        <h2>Frequently asked questions</h2>
+        <div id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contact">
+      <h2>Contact</h2>
+      <div class="cards" id="contactList"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="logos">
+        <img src="img/sunway_white.png" alt="Sunway University and Sunway Business School">
+        <img src="img/asli_white.png" alt="Asian Strategy and Leadership Institute (ASLI)">
+      </div>
+      <p id="deliveredBy"></p>
+      <p class="muted">© 2027 Sunway Business School Executive Education</p>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
